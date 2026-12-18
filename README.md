@@ -57,4 +57,4 @@ The committed `results/` folder contains the executed run's small JSON and CSV a
 
 The corrected final test scores are reported from identical rows for all methods. An earlier debugging run inspected scores produced by a defective annotation decoder; those outputs were discarded, and the corrected decoder was independently checked against WFDB. Because those test record identities and invalid scores were seen during debugging, the final comparison is not a pristine blind evaluation. The report treats the results as exploratory and does not claim an untouched independent holdout. The test contains only four patient groups, and the work is not suitable for clinical decisions or claims about deployment.
 
-The executable source of record is the code at the commit identified in the final report appendix. The full report PDF and its source appendix are in the parent assignment workspace.
+The executable source of record is the code at the commit identified in the final report appendix. The report is submitted as a separate PDF; its appendix repeats the source and records the matching commit hash.

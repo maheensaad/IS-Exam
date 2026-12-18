@@ -1,0 +1,15 @@
+{
+  "cnn": {
+    "learning_rate": 0.0003,
+    "dropout": 0.0
+  },
+  "adversarial": {
+    "learning_rate": 0.0003,
+    "adv_lambda": 0.001
+  },
+  "weighted_adversarial": {
+    "learning_rate": 0.0003,
+    "adv_lambda": 0.001,
+    "class_weight": "sqrt_inverse"
+  }
+}

@@ -1,0 +1,1542 @@
+{
+  "test_records": [
+    106,
+    201,
+    202,
+    209,
+    220
+  ],
+  "test_patient_groups": [
+    "106",
+    "209",
+    "220",
+    "patient_201_202"
+  ],
+  "patient_group_count": 4,
+  "test_counts": [
+    9774,
+    660,
+    738
+  ],
+  "test_prevalence": [
+    0.8748657357679914,
+    0.05907626208378088,
+    0.06605800214822771
+  ],
+  "per_record": [
+    {
+      "record": 106,
+      "patient_group": "106",
+      "support": [
+        1507,
+        0,
+        520
+      ],
+      "methods": {
+        "cnn": {
+          "s_sensitivity_mean": null,
+          "s_sensitivity_sd": null,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 0.0,
+          "v_sensitivity_mean": 0.02435897435897436,
+          "v_sensitivity_sd": 0.03573682016606758,
+          "missed_v_mean": 507.3333333333333,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.007692307692307693,
+              "missed_v": 516,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  516,
+                  0,
+                  4
+                ]
+              ]
+            },
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.0,
+              "missed_v": 520,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  520,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.06538461538461539,
+              "missed_v": 486,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  486,
+                  0,
+                  34
+                ]
+              ]
+            }
+          ]
+        },
+        "adversarial": {
+          "s_sensitivity_mean": null,
+          "s_sensitivity_sd": null,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 0.0,
+          "v_sensitivity_mean": 0.16602564102564102,
+          "v_sensitivity_sd": 0.15015196115882806,
+          "missed_v_mean": 433.6666666666667,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.0,
+              "missed_v": 520,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  520,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.2923076923076923,
+              "missed_v": 368,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  368,
+                  0,
+                  152
+                ]
+              ]
+            },
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.20576923076923076,
+              "missed_v": 413,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  413,
+                  0,
+                  107
+                ]
+              ]
+            }
+          ]
+        },
+        "weighted_adversarial": {
+          "s_sensitivity_mean": null,
+          "s_sensitivity_sd": null,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 0.0,
+          "v_sensitivity_mean": 0.015384615384615385,
+          "v_sensitivity_sd": 0.026646935501059656,
+          "missed_v_mean": 512.0,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.0,
+              "missed_v": 520,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  520,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.046153846153846156,
+              "missed_v": 496,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  496,
+                  0,
+                  24
+                ]
+              ]
+            },
+            {
+              "sensitivity": null,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 0,
+              "v_sensitivity": 0.0,
+              "missed_v": 520,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1507,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  520,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record": 201,
+      "patient_group": "patient_201_202",
+      "support": [
+        1635,
+        128,
+        198
+      ],
+      "methods": {
+        "cnn": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 128.0,
+          "v_sensitivity_mean": 0.0033670033670033673,
+          "v_sensitivity_sd": 0.002915910450452656,
+          "missed_v_mean": 197.33333333333334,
+          "false_v_alerts_mean": 0.3333333333333333,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.005050505050505051,
+              "missed_v": 197,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1635,
+                  0,
+                  0
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  197,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.0,
+              "missed_v": 198,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1635,
+                  0,
+                  0
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  198,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.005050505050505051,
+              "missed_v": 197,
+              "false_v_alerts": 1,
+              "confusion": [
+                [
+                  1634,
+                  0,
+                  1
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  197,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 128.0,
+          "v_sensitivity_mean": 0.08249158249158249,
+          "v_sensitivity_sd": 0.13852876482943235,
+          "missed_v_mean": 181.66666666666666,
+          "false_v_alerts_mean": 3.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.0,
+              "missed_v": 198,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1635,
+                  0,
+                  0
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  198,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.24242424242424243,
+              "missed_v": 150,
+              "false_v_alerts": 8,
+              "confusion": [
+                [
+                  1634,
+                  0,
+                  1
+                ],
+                [
+                  121,
+                  0,
+                  7
+                ],
+                [
+                  150,
+                  0,
+                  48
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.005050505050505051,
+              "missed_v": 197,
+              "false_v_alerts": 1,
+              "confusion": [
+                [
+                  1634,
+                  0,
+                  1
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  197,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "weighted_adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 128.0,
+          "v_sensitivity_mean": 0.0016835016835016836,
+          "v_sensitivity_sd": 0.002915910450452656,
+          "missed_v_mean": 197.66666666666666,
+          "false_v_alerts_mean": 0.3333333333333333,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.0,
+              "missed_v": 198,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1635,
+                  0,
+                  0
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  198,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.005050505050505051,
+              "missed_v": 197,
+              "false_v_alerts": 1,
+              "confusion": [
+                [
+                  1634,
+                  0,
+                  1
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  197,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 128,
+              "v_sensitivity": 0.0,
+              "missed_v": 198,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1635,
+                  0,
+                  0
+                ],
+                [
+                  128,
+                  0,
+                  0
+                ],
+                [
+                  198,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record": 202,
+      "patient_group": "patient_201_202",
+      "support": [
+        2060,
+        55,
+        19
+      ],
+      "methods": {
+        "cnn": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 55.0,
+          "v_sensitivity_mean": 0.0,
+          "v_sensitivity_sd": 0.0,
+          "missed_v_mean": 19.0,
+          "false_v_alerts_mean": 1.3333333333333333,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.0,
+              "missed_v": 19,
+              "false_v_alerts": 2,
+              "confusion": [
+                [
+                  2060,
+                  0,
+                  0
+                ],
+                [
+                  53,
+                  0,
+                  2
+                ],
+                [
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.0,
+              "missed_v": 19,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2060,
+                  0,
+                  0
+                ],
+                [
+                  55,
+                  0,
+                  0
+                ],
+                [
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.0,
+              "missed_v": 19,
+              "false_v_alerts": 2,
+              "confusion": [
+                [
+                  2060,
+                  0,
+                  0
+                ],
+                [
+                  53,
+                  0,
+                  2
+                ],
+                [
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 55.0,
+          "v_sensitivity_mean": 0.24561403508771928,
+          "v_sensitivity_sd": 0.3383737109120335,
+          "missed_v_mean": 14.333333333333334,
+          "false_v_alerts_mean": 3.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.0,
+              "missed_v": 19,
+              "false_v_alerts": 2,
+              "confusion": [
+                [
+                  2060,
+                  0,
+                  0
+                ],
+                [
+                  53,
+                  0,
+                  2
+                ],
+                [
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.631578947368421,
+              "missed_v": 7,
+              "false_v_alerts": 4,
+              "confusion": [
+                [
+                  2058,
+                  0,
+                  2
+                ],
+                [
+                  53,
+                  0,
+                  2
+                ],
+                [
+                  7,
+                  0,
+                  12
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.10526315789473684,
+              "missed_v": 17,
+              "false_v_alerts": 3,
+              "confusion": [
+                [
+                  2059,
+                  0,
+                  1
+                ],
+                [
+                  53,
+                  0,
+                  2
+                ],
+                [
+                  17,
+                  0,
+                  2
+                ]
+              ]
+            }
+          ]
+        },
+        "weighted_adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 55.0,
+          "v_sensitivity_mean": 0.0,
+          "v_sensitivity_sd": 0.0,
+          "missed_v_mean": 19.0,
+          "false_v_alerts_mean": 0.6666666666666666,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.0,
+              "missed_v": 19,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2060,
+                  0,
+                  0
+                ],
+                [
+                  55,
+                  0,
+                  0
+                ],
+                [
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.0,
+              "missed_v": 19,
+              "false_v_alerts": 2,
+              "confusion": [
+                [
+                  2060,
+                  0,
+                  0
+                ],
+                [
+                  53,
+                  0,
+                  2
+                ],
+                [
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 55,
+              "v_sensitivity": 0.0,
+              "missed_v": 19,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2060,
+                  0,
+                  0
+                ],
+                [
+                  55,
+                  0,
+                  0
+                ],
+                [
+                  19,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record": 209,
+      "patient_group": "209",
+      "support": [
+        2620,
+        383,
+        1
+      ],
+      "methods": {
+        "cnn": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 383.0,
+          "v_sensitivity_mean": 0.0,
+          "v_sensitivity_sd": 0.0,
+          "missed_v_mean": 1.0,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 383.0,
+          "v_sensitivity_mean": 0.3333333333333333,
+          "v_sensitivity_sd": 0.5773502691896258,
+          "missed_v_mean": 0.6666666666666666,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 1.0,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "weighted_adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 383.0,
+          "v_sensitivity_mean": 0.0,
+          "v_sensitivity_sd": 0.0,
+          "missed_v_mean": 1.0,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 383,
+              "v_sensitivity": 0.0,
+              "missed_v": 1,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  2620,
+                  0,
+                  0
+                ],
+                [
+                  383,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record": 220,
+      "patient_group": "220",
+      "support": [
+        1952,
+        94,
+        0
+      ],
+      "methods": {
+        "cnn": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 94.0,
+          "v_sensitivity_mean": null,
+          "v_sensitivity_sd": null,
+          "missed_v_mean": 0.0,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 94.0,
+          "v_sensitivity_mean": null,
+          "v_sensitivity_sd": null,
+          "missed_v_mean": 0.0,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "weighted_adversarial": {
+          "s_sensitivity_mean": 0.0,
+          "s_sensitivity_sd": 0.0,
+          "s_precision_mean": 0.0,
+          "false_s_alerts_mean": 0.0,
+          "missed_s_mean": 94.0,
+          "v_sensitivity_mean": null,
+          "v_sensitivity_sd": null,
+          "missed_v_mean": 0.0,
+          "false_v_alerts_mean": 0.0,
+          "per_seed": [
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "sensitivity": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "false_s_alerts": 0,
+              "missed_s": 94,
+              "v_sensitivity": null,
+              "missed_v": 0,
+              "false_v_alerts": 0,
+              "confusion": [
+                [
+                  1952,
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bootstrap": {
+    "seed": 20261219,
+    "resamples": 10000,
+    "seeds_pooled_in_confusion_counts": [
+      26,
+      42,
+      71
+    ],
+    "unit": "patient group, with records 201 and 202 resampled together",
+    "note": "Only four test patient groups are available; percentile intervals are exploratory and fragile.",
+    "paired_method_differences": {
+      "macro_f1_weighted_minus_cnn": {
+        "mean": -0.003666041310225984,
+        "median": -0.004455049626119867,
+        "percentile_95_interval": [
+          -0.006002715287420579,
+          0.0
+        ],
+        "replicates": 10000
+      },
+      "s_sensitivity_weighted_minus_cnn": {
+        "mean": 0.0,
+        "median": 0.0,
+        "percentile_95_interval": [
+          0.0,
+          0.0
+        ],
+        "replicates": 10000
+      },
+      "macro_f1_weighted_minus_adversarial": {
+        "mean": -0.08051153187972987,
+        "median": -0.07836210337878169,
+        "percentile_95_interval": [
+          -0.166677640997498,
+          -0.05698066185665196
+        ],
+        "replicates": 10000
+      },
+      "s_sensitivity_weighted_minus_adversarial": {
+        "mean": 0.0,
+        "median": 0.0,
+        "percentile_95_interval": [
+          0.0,
+          0.0
+        ],
+        "replicates": 10000
+      }
+    }
+  }
+}

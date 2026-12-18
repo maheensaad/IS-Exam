@@ -1,0 +1,1560 @@
+{
+  "protocol": "train/validation only; final test records were not loaded",
+  "train_records": [
+    101,
+    108,
+    109,
+    112,
+    114,
+    115,
+    116,
+    118,
+    119,
+    122,
+    203,
+    205,
+    208,
+    215,
+    223,
+    230
+  ],
+  "validation_records": [
+    124,
+    207
+  ],
+  "excluded_test_ids_used_only_to_define_train_ids": [
+    106,
+    201,
+    202,
+    209,
+    220
+  ],
+  "train_counts": [
+    35057,
+    201,
+    2812
+  ],
+  "validation_counts": [
+    3077,
+    138,
+    257
+  ],
+  "search": {
+    "learning_rates": [
+      0.001,
+      0.0003
+    ],
+    "adversarial_lambdas": [
+      0.001,
+      0.005,
+      0.01
+    ],
+    "dropout_values": [
+      0.0,
+      0.25
+    ],
+    "class_weight_schemes": [
+      "inverse",
+      "sqrt_inverse"
+    ],
+    "seeds": [
+      26,
+      42,
+      71
+    ],
+    "max_epochs": 15,
+    "batch_size": 256,
+    "patience": 3,
+    "configs": 22,
+    "runs": 66,
+    "maximum_epoch_runs": 990
+  },
+  "summary": {
+    "cnn": {
+      "selected": {
+        "config_index": 2,
+        "config": {
+          "learning_rate": 0.0003,
+          "dropout": 0.0
+        },
+        "mean_val_macro_f1": 0.38597938608157073,
+        "sd_val_macro_f1": 0.06416305796992716,
+        "mean_val_s_f1": 0.0,
+        "mean_val_s_sensitivity": 0.0,
+        "mean_selected_epoch": 3.0
+      },
+      "all_configs": [
+        {
+          "config_index": 0,
+          "config": {
+            "learning_rate": 0.001,
+            "dropout": 0.0
+          },
+          "mean_val_macro_f1": 0.3162632105558507,
+          "sd_val_macro_f1": 0.002630753871262662,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 3.0
+        },
+        {
+          "config_index": 1,
+          "config": {
+            "learning_rate": 0.001,
+            "dropout": 0.25
+          },
+          "mean_val_macro_f1": 0.3133440698867031,
+          "sd_val_macro_f1": 0.00020020284541861035,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 1.3333333333333333
+        },
+        {
+          "config_index": 2,
+          "config": {
+            "learning_rate": 0.0003,
+            "dropout": 0.0
+          },
+          "mean_val_macro_f1": 0.38597938608157073,
+          "sd_val_macro_f1": 0.06416305796992716,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 3.0
+        },
+        {
+          "config_index": 3,
+          "config": {
+            "learning_rate": 0.0003,
+            "dropout": 0.25
+          },
+          "mean_val_macro_f1": 0.32075310835064674,
+          "sd_val_macro_f1": 0.013033033900201099,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 2.0
+        }
+      ]
+    },
+    "adversarial": {
+      "selected": {
+        "config_index": 3,
+        "config": {
+          "learning_rate": 0.0003,
+          "adv_lambda": 0.001
+        },
+        "mean_val_macro_f1": 0.4132971435776942,
+        "sd_val_macro_f1": 0.021381169300475365,
+        "mean_val_s_f1": 0.0,
+        "mean_val_s_sensitivity": 0.0,
+        "mean_selected_epoch": 4.0
+      },
+      "all_configs": [
+        {
+          "config_index": 0,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.001
+          },
+          "mean_val_macro_f1": 0.31634164358443523,
+          "sd_val_macro_f1": 0.0027123125873831605,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 3.0
+        },
+        {
+          "config_index": 1,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.005
+          },
+          "mean_val_macro_f1": 0.3161621731255139,
+          "sd_val_macro_f1": 0.0025569801180552578,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 3.0
+        },
+        {
+          "config_index": 2,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.01
+          },
+          "mean_val_macro_f1": 0.3162037072997171,
+          "sd_val_macro_f1": 0.002586005809467962,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 3.0
+        },
+        {
+          "config_index": 3,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.001
+          },
+          "mean_val_macro_f1": 0.4132971435776942,
+          "sd_val_macro_f1": 0.021381169300475365,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 4.0
+        },
+        {
+          "config_index": 4,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.005
+          },
+          "mean_val_macro_f1": 0.3866206077625456,
+          "sd_val_macro_f1": 0.06489575348243018,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 3.0
+        },
+        {
+          "config_index": 5,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.01
+          },
+          "mean_val_macro_f1": 0.3871221238641757,
+          "sd_val_macro_f1": 0.054406576624131946,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 4.0
+        }
+      ]
+    },
+    "weighted_adversarial": {
+      "selected": {
+        "config_index": 7,
+        "config": {
+          "learning_rate": 0.0003,
+          "adv_lambda": 0.001,
+          "class_weight": "sqrt_inverse"
+        },
+        "mean_val_macro_f1": 0.38625317967101513,
+        "sd_val_macro_f1": 0.06415935757286725,
+        "mean_val_s_f1": 0.0,
+        "mean_val_s_sensitivity": 0.0,
+        "mean_selected_epoch": 2.3333333333333335
+      },
+      "all_configs": [
+        {
+          "config_index": 0,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.001,
+            "class_weight": "inverse"
+          },
+          "mean_val_macro_f1": 0.20708597658096914,
+          "sd_val_macro_f1": 0.08826198105421221,
+          "mean_val_s_f1": 0.033642326099150084,
+          "mean_val_s_sensitivity": 0.12318840579710144,
+          "mean_selected_epoch": 4.0
+        },
+        {
+          "config_index": 1,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.001,
+            "class_weight": "sqrt_inverse"
+          },
+          "mean_val_macro_f1": 0.32254113325607947,
+          "sd_val_macro_f1": 0.013673352069663152,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 9.0
+        },
+        {
+          "config_index": 2,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.005,
+            "class_weight": "inverse"
+          },
+          "mean_val_macro_f1": 0.2283897254360957,
+          "sd_val_macro_f1": 0.08768217049815277,
+          "mean_val_s_f1": 0.031977191293113265,
+          "mean_val_s_sensitivity": 0.10386473429951691,
+          "mean_selected_epoch": 6.0
+        },
+        {
+          "config_index": 3,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.005,
+            "class_weight": "sqrt_inverse"
+          },
+          "mean_val_macro_f1": 0.3209036348709215,
+          "sd_val_macro_f1": 0.014825990026328064,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 4.0
+        },
+        {
+          "config_index": 4,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.01,
+            "class_weight": "inverse"
+          },
+          "mean_val_macro_f1": 0.22617615839522642,
+          "sd_val_macro_f1": 0.08557822855331407,
+          "mean_val_s_f1": 0.03191302949629396,
+          "mean_val_s_sensitivity": 0.10386473429951691,
+          "mean_selected_epoch": 6.0
+        },
+        {
+          "config_index": 5,
+          "config": {
+            "learning_rate": 0.001,
+            "adv_lambda": 0.01,
+            "class_weight": "sqrt_inverse"
+          },
+          "mean_val_macro_f1": 0.32109498492131405,
+          "sd_val_macro_f1": 0.015050814649213583,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 4.0
+        },
+        {
+          "config_index": 6,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.001,
+            "class_weight": "inverse"
+          },
+          "mean_val_macro_f1": 0.30095219838814713,
+          "sd_val_macro_f1": 0.0011352612214890491,
+          "mean_val_s_f1": 0.015256202179457452,
+          "mean_val_s_sensitivity": 0.012077294685990338,
+          "mean_selected_epoch": 9.333333333333334
+        },
+        {
+          "config_index": 7,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.001,
+            "class_weight": "sqrt_inverse"
+          },
+          "mean_val_macro_f1": 0.38625317967101513,
+          "sd_val_macro_f1": 0.06415935757286725,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 2.3333333333333335
+        },
+        {
+          "config_index": 8,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.005,
+            "class_weight": "inverse"
+          },
+          "mean_val_macro_f1": 0.3025003492091722,
+          "sd_val_macro_f1": 0.0004821432309496648,
+          "mean_val_s_f1": 0.0035650623885918,
+          "mean_val_s_sensitivity": 0.0024154589371980675,
+          "mean_selected_epoch": 13.333333333333334
+        },
+        {
+          "config_index": 9,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.005,
+            "class_weight": "sqrt_inverse"
+          },
+          "mean_val_macro_f1": 0.3823050820128076,
+          "sd_val_macro_f1": 0.06315168520292003,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 2.3333333333333335
+        },
+        {
+          "config_index": 10,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.01,
+            "class_weight": "inverse"
+          },
+          "mean_val_macro_f1": 0.30235125952148595,
+          "sd_val_macro_f1": 0.0012418699393356894,
+          "mean_val_s_f1": 0.014330322292851567,
+          "mean_val_s_sensitivity": 0.00966183574879227,
+          "mean_selected_epoch": 9.666666666666666
+        },
+        {
+          "config_index": 11,
+          "config": {
+            "learning_rate": 0.0003,
+            "adv_lambda": 0.01,
+            "class_weight": "sqrt_inverse"
+          },
+          "mean_val_macro_f1": 0.3592836979313825,
+          "sd_val_macro_f1": 0.07526305513883767,
+          "mean_val_s_f1": 0.0,
+          "mean_val_s_sensitivity": 0.0,
+          "mean_selected_epoch": 2.0
+        }
+      ]
+    }
+  },
+  "trials": [
+    {
+      "method": "cnn",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "dropout": 0.0
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.25
+    },
+    {
+      "method": "cnn",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "dropout": 0.0
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.3178975623061952,
+      "recomputed_val_macro_f1": 0.3178975623061952,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3178975623061952,
+      "selected_epoch": 6,
+      "epochs_run": 9,
+      "seconds": 6.4
+    },
+    {
+      "method": "cnn",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "dropout": 0.0
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.31766358664134886,
+      "recomputed_val_macro_f1": 0.31766358664134886,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31766358664134886,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 3.86
+    },
+    {
+      "method": "cnn",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "dropout": 0.25
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31357524422009303,
+      "recomputed_val_macro_f1": 0.31357524422009303,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31357524422009303,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 3.91
+    },
+    {
+      "method": "cnn",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "dropout": 0.25
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.29
+    },
+    {
+      "method": "cnn",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "dropout": 0.25
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.29
+    },
+    {
+      "method": "cnn",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.0003,
+        "dropout": 0.0
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.41021492206620014,
+      "recomputed_val_macro_f1": 0.41021492206620014,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.41021492206620014,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.17
+    },
+    {
+      "method": "cnn",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.0003,
+        "dropout": 0.0
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.57
+    },
+    {
+      "method": "cnn",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.0003,
+        "dropout": 0.0
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.4344947534585038,
+      "recomputed_val_macro_f1": 0.4344947534585038,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.4344947534585038,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.14
+    },
+    {
+      "method": "cnn",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.0003,
+        "dropout": 0.25
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.27
+    },
+    {
+      "method": "cnn",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.0003,
+        "dropout": 0.25
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.28
+    },
+    {
+      "method": "cnn",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.0003,
+        "dropout": 0.25
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.335802359611924,
+      "recomputed_val_macro_f1": 0.335802359611924,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.335802359611924,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.64
+    },
+    {
+      "method": "adversarial",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 4.02
+    },
+    {
+      "method": "adversarial",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.3176018937181187,
+      "recomputed_val_macro_f1": 0.3176018937181187,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3176018937181187,
+      "selected_epoch": 6,
+      "epochs_run": 9,
+      "seconds": 7.76
+    },
+    {
+      "method": "adversarial",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.3181945543151788,
+      "recomputed_val_macro_f1": 0.3181945543151788,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3181945543151788,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.59
+    },
+    {
+      "method": "adversarial",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 4.14
+    },
+    {
+      "method": "adversarial",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.317340500083415,
+      "recomputed_val_macro_f1": 0.317340500083415,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.317340500083415,
+      "selected_epoch": 6,
+      "epochs_run": 9,
+      "seconds": 7.27
+    },
+    {
+      "method": "adversarial",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.3179175365731186,
+      "recomputed_val_macro_f1": 0.3179175365731186,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3179175365731186,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.42
+    },
+    {
+      "method": "adversarial",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.74
+    },
+    {
+      "method": "adversarial",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.3174711944619201,
+      "recomputed_val_macro_f1": 0.3174711944619201,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3174711944619201,
+      "selected_epoch": 6,
+      "epochs_run": 9,
+      "seconds": 7.31
+    },
+    {
+      "method": "adversarial",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.31791144471722316,
+      "recomputed_val_macro_f1": 0.31791144471722316,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31791144471722316,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.49
+    },
+    {
+      "method": "adversarial",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.41021492206620014,
+      "recomputed_val_macro_f1": 0.41021492206620014,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.41021492206620014,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.88
+    },
+    {
+      "method": "adversarial",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.39362435951020913,
+      "recomputed_val_macro_f1": 0.39362435951020913,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.39362435951020913,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.92
+    },
+    {
+      "method": "adversarial",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.4360521491566733,
+      "recomputed_val_macro_f1": 0.4360521491566733,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.4360521491566733,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.93
+    },
+    {
+      "method": "adversarial",
+      "config_index": 4,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.41021492206620014,
+      "recomputed_val_macro_f1": 0.41021492206620014,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.41021492206620014,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.92
+    },
+    {
+      "method": "adversarial",
+      "config_index": 4,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.8
+    },
+    {
+      "method": "adversarial",
+      "config_index": 4,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.43641841850142854,
+      "recomputed_val_macro_f1": 0.43641841850142854,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.43641841850142854,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.97
+    },
+    {
+      "method": "adversarial",
+      "config_index": 5,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.32795230971485556,
+      "recomputed_val_macro_f1": 0.32795230971485556,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.32795230971485556,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.99
+    },
+    {
+      "method": "adversarial",
+      "config_index": 5,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.39842383099712086,
+      "recomputed_val_macro_f1": 0.39842383099712086,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.39842383099712086,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 5.96
+    },
+    {
+      "method": "adversarial",
+      "config_index": 5,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.4349902308805507,
+      "recomputed_val_macro_f1": 0.4349902308805507,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.4349902308805507,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 6.02
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001,
+        "class_weight": "inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.17693894733759938,
+      "recomputed_val_macro_f1": 0.17693894733759938,
+      "val_s_sensitivity": 0.11594202898550725,
+      "val_s_f1": 0.025848142164781908,
+      "val_macro_f1_final_weights": 0.17693894733759938,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.64
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001,
+        "class_weight": "inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.30647167757250016,
+      "recomputed_val_macro_f1": 0.30647167757250016,
+      "val_s_sensitivity": 0.028985507246376812,
+      "val_s_f1": 0.03278688524590164,
+      "val_macro_f1_final_weights": 0.30647167757250016,
+      "selected_epoch": 9,
+      "epochs_run": 12,
+      "seconds": 9.73
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 0,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001,
+        "class_weight": "inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.13784730483280785,
+      "recomputed_val_macro_f1": 0.13784730483280785,
+      "val_s_sensitivity": 0.2246376811594203,
+      "val_s_f1": 0.042291950886766703,
+      "val_macro_f1_final_weights": 0.13784730483280785,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.88
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.3383292616657558,
+      "recomputed_val_macro_f1": 0.3383292616657558,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3383292616657558,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.86
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.3147557328015952,
+      "recomputed_val_macro_f1": 0.3147557328015952,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3147557328015952,
+      "selected_epoch": 15,
+      "epochs_run": 15,
+      "seconds": 11.83
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 1,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.001,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.3145384053008875,
+      "recomputed_val_macro_f1": 0.3145384053008875,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3145384053008875,
+      "selected_epoch": 11,
+      "epochs_run": 14,
+      "seconds": 11.09
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005,
+        "class_weight": "inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.24250352000760222,
+      "recomputed_val_macro_f1": 0.24250352000760222,
+      "val_s_sensitivity": 0.057971014492753624,
+      "val_s_f1": 0.02053915275994865,
+      "val_macro_f1_final_weights": 0.24250352000760222,
+      "selected_epoch": 3,
+      "epochs_run": 6,
+      "seconds": 5.32
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005,
+        "class_weight": "inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.30815888198997127,
+      "recomputed_val_macro_f1": 0.30815888198997127,
+      "val_s_sensitivity": 0.028985507246376812,
+      "val_s_f1": 0.03361344537815126,
+      "val_macro_f1_final_weights": 0.30815888198997127,
+      "selected_epoch": 14,
+      "epochs_run": 15,
+      "seconds": 11.86
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 2,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005,
+        "class_weight": "inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.13450677431071367,
+      "recomputed_val_macro_f1": 0.13450677431071367,
+      "val_s_sensitivity": 0.2246376811594203,
+      "val_s_f1": 0.04177897574123989,
+      "val_macro_f1_final_weights": 0.13450677431071367,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.9
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.33784934776833137,
+      "recomputed_val_macro_f1": 0.33784934776833137,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.33784934776833137,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.87
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.31032315154354556,
+      "recomputed_val_macro_f1": 0.31032315154354556,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31032315154354556,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.86
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 3,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.005,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.3145384053008875,
+      "recomputed_val_macro_f1": 0.3145384053008875,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3145384053008875,
+      "selected_epoch": 10,
+      "epochs_run": 13,
+      "seconds": 10.42
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 4,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01,
+        "class_weight": "inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.2325884489366812,
+      "recomputed_val_macro_f1": 0.2325884489366812,
+      "val_s_sensitivity": 0.057971014492753624,
+      "val_s_f1": 0.01875732708089097,
+      "val_macro_f1_final_weights": 0.2325884489366812,
+      "selected_epoch": 3,
+      "epochs_run": 6,
+      "seconds": 5.33
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 4,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01,
+        "class_weight": "inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.3083678766799313,
+      "recomputed_val_macro_f1": 0.3083678766799313,
+      "val_s_sensitivity": 0.028985507246376812,
+      "val_s_f1": 0.03463203463203463,
+      "val_macro_f1_final_weights": 0.3083678766799313,
+      "selected_epoch": 14,
+      "epochs_run": 15,
+      "seconds": 11.92
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 4,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01,
+        "class_weight": "inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.1375721495690667,
+      "recomputed_val_macro_f1": 0.1375721495690667,
+      "val_s_sensitivity": 0.2246376811594203,
+      "val_s_f1": 0.04234972677595628,
+      "val_macro_f1_final_weights": 0.1375721495690667,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.91
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 5,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.3382920288157692,
+      "recomputed_val_macro_f1": 0.3382920288157692,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3382920288157692,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.9
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 5,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.31032315154354556,
+      "recomputed_val_macro_f1": 0.31032315154354556,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31032315154354556,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 3.87
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 5,
+      "config": {
+        "learning_rate": 0.001,
+        "adv_lambda": 0.01,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.31466977440462746,
+      "recomputed_val_macro_f1": 0.31466977440462746,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31466977440462746,
+      "selected_epoch": 10,
+      "epochs_run": 13,
+      "seconds": 10.53
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 6,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001,
+        "class_weight": "inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.2997732494740415,
+      "recomputed_val_macro_f1": 0.2997732494740415,
+      "val_s_sensitivity": 0.028985507246376812,
+      "val_s_f1": 0.035242290748898675,
+      "val_macro_f1_final_weights": 0.2997732494740415,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 6.13
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 6,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001,
+        "class_weight": "inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.30203803726219985,
+      "recomputed_val_macro_f1": 0.30203803726219985,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.30203803726219985,
+      "selected_epoch": 15,
+      "epochs_run": 15,
+      "seconds": 12.06
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 6,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001,
+        "class_weight": "inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.3010453084282001,
+      "recomputed_val_macro_f1": 0.3010453084282001,
+      "val_s_sensitivity": 0.007246376811594203,
+      "val_s_f1": 0.010526315789473684,
+      "val_macro_f1_final_weights": 0.3010453084282001,
+      "selected_epoch": 9,
+      "epochs_run": 12,
+      "seconds": 9.88
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 7,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31718624658521444,
+      "recomputed_val_macro_f1": 0.31718624658521444,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31718624658521444,
+      "selected_epoch": 3,
+      "epochs_run": 6,
+      "seconds": 5.41
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 7,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.3975758248205614,
+      "recomputed_val_macro_f1": 0.3975758248205614,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3975758248205614,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.72
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 7,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.001,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.4439974676072696,
+      "recomputed_val_macro_f1": 0.4439974676072696,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.4439974676072696,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.71
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 8,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005,
+        "class_weight": "inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.30300013660843644,
+      "recomputed_val_macro_f1": 0.30300013660843644,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.30300013660843644,
+      "selected_epoch": 15,
+      "epochs_run": 15,
+      "seconds": 12.68
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 8,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005,
+        "class_weight": "inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.30203803726219985,
+      "recomputed_val_macro_f1": 0.30203803726219985,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.30203803726219985,
+      "selected_epoch": 15,
+      "epochs_run": 15,
+      "seconds": 12.26
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 8,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005,
+        "class_weight": "inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.30246287375688025,
+      "recomputed_val_macro_f1": 0.30246287375688025,
+      "val_s_sensitivity": 0.007246376811594203,
+      "val_s_f1": 0.0106951871657754,
+      "val_macro_f1_final_weights": 0.30246287375688025,
+      "selected_epoch": 10,
+      "epochs_run": 13,
+      "seconds": 10.67
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 9,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.3173126958293199,
+      "recomputed_val_macro_f1": 0.3173126958293199,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3173126958293199,
+      "selected_epoch": 3,
+      "epochs_run": 6,
+      "seconds": 5.48
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 9,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.3861634042409379,
+      "recomputed_val_macro_f1": 0.3861634042409379,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.3861634042409379,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.76
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 9,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.005,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.443439145968165,
+      "recomputed_val_macro_f1": 0.443439145968165,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.443439145968165,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.73
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 10,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01,
+        "class_weight": "inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.30371975340471596,
+      "recomputed_val_macro_f1": 0.30371975340471596,
+      "val_s_sensitivity": 0.021739130434782608,
+      "val_s_f1": 0.03278688524590164,
+      "val_macro_f1_final_weights": 0.30371975340471596,
+      "selected_epoch": 4,
+      "epochs_run": 7,
+      "seconds": 6.17
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 10,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01,
+        "class_weight": "inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.30203803726219985,
+      "recomputed_val_macro_f1": 0.30203803726219985,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.30203803726219985,
+      "selected_epoch": 15,
+      "epochs_run": 15,
+      "seconds": 12.12
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 10,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01,
+        "class_weight": "inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.30129598789754214,
+      "recomputed_val_macro_f1": 0.30129598789754214,
+      "val_s_sensitivity": 0.007246376811594203,
+      "val_s_f1": 0.01020408163265306,
+      "val_macro_f1_final_weights": 0.30129598789754214,
+      "selected_epoch": 10,
+      "epochs_run": 13,
+      "seconds": 10.7
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 11,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 26,
+      "best_callback_val_macro_f1": 0.31848564194704326,
+      "recomputed_val_macro_f1": 0.31848564194704326,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31848564194704326,
+      "selected_epoch": 3,
+      "epochs_run": 6,
+      "seconds": 5.49
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 11,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 42,
+      "best_callback_val_macro_f1": 0.31322848272000814,
+      "recomputed_val_macro_f1": 0.31322848272000814,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.31322848272000814,
+      "selected_epoch": 1,
+      "epochs_run": 4,
+      "seconds": 4.51
+    },
+    {
+      "method": "weighted_adversarial",
+      "config_index": 11,
+      "config": {
+        "learning_rate": 0.0003,
+        "adv_lambda": 0.01,
+        "class_weight": "sqrt_inverse"
+      },
+      "seed": 71,
+      "best_callback_val_macro_f1": 0.446136969127096,
+      "recomputed_val_macro_f1": 0.446136969127096,
+      "val_s_sensitivity": 0.0,
+      "val_s_f1": 0.0,
+      "val_macro_f1_final_weights": 0.446136969127096,
+      "selected_epoch": 2,
+      "epochs_run": 5,
+      "seconds": 4.83
+    }
+  ],
+  "wall_seconds": 410.25
+}

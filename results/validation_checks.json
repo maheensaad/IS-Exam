@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "wfdb_reference_version": "5.17.0",
+  "records_checked": 48,
+  "mapped_annotation_events_checked": 100648,
+  "synthetic_annotation_controls": "PASS",
+  "signal_records_checked": 44,
+  "records_without_MLII": [
+    "102",
+    "104"
+  ],
+  "signal_samples_compared": 28600000,
+  "max_signal_abs_error": 0.0,
+  "split_counts": {
+    "train": [
+      35057,
+      201,
+      2812
+    ],
+    "validation": [
+      3077,
+      138,
+      257
+    ],
+    "test": [
+      9774,
+      660,
+      738
+    ]
+  },
+  "window_edge_audit": {
+    "train": {
+      "raw_mapped_counts": [
+        35070,
+        201,
+        2812
+      ],
+      "dropped": [
+        13,
+        0,
+        0
+      ]
+    },
+    "validation": {
+      "raw_mapped_counts": [
+        3079,
+        138,
+        257
+      ],
+      "dropped": [
+        2,
+        0,
+        0
+      ]
+    },
+    "test": {
+      "raw_mapped_counts": [
+        9778,
+        660,
+        738
+      ],
+      "dropped": [
+        4,
+        0,
+        0
+      ]
+    }
+  },
+  "final_outputs_current": true,
+  "final_confusion_matrices_checked": 9,
+  "prediction_order_and_truth_checks": "PASS",
+  "all_reported_metrics_recomputed": "PASS",
+  "metrics_toy_case": "PASS",
+  "split_leakage_assertions": "PASS"
+}
